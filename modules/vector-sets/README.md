@@ -13,6 +13,9 @@ Moreover, Vector sets implement optional filtered search capabilities: it is pos
 
 **WARNING:** If you are running **Redis 8.0 RC1 or greater** you don't need to install anything, just compile Redis, and the Vector Sets commands will be part of the default install. Otherwise to test Vector Sets with older Redis versions follow the following instructions.
 
+
+<!-- test change to check for opensource contribution -->
+
 Build with:
 
     make
